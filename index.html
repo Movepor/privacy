@@ -9,10 +9,10 @@
 <meta name="publisher" content="杭州止也建筑设计科技有限公司">
 <title>隐私政策 · 一步到位</title>
 <!--
-  公司名称、注册地址、联系电话已按营业执照信息填写。
-  税号与银行账户等财务信息未写入本页面：它们与个人信息处理无关，公开在公网容易被冒用，
-  建议只填在应用商店后台的资质信息里。
-  如需补充电子邮箱，可在第 12 节的联系卡片里加一行 <dt>电子邮箱</dt><dd>…</dd>。
+  本页按国内应用商店常见的隐私政策体例撰写，共七条。
+  公司名称、注册地址、联系电话已按营业执照信息填写；
+  税号与银行账户等财务信息未写入本页面（与个人信息处理无关，公开在公网容易被冒用）。
+  如需补充电子邮箱，可在第七条的联系卡片里加一行 <dt>电子邮箱</dt><dd>…</dd>。
 -->
 <style>
   :root{
@@ -26,7 +26,6 @@
     --red:#ff5c5c;
     --green:#45d68c;
     --blue:#4d9dff;
-    --purple:#a97bff;
     --radius:16px;
     --max:860px;
   }
@@ -100,8 +99,9 @@
     background:linear-gradient(90deg,var(--accent),var(--red));
     margin-top:18px;
   }
-  .lede{color:var(--text-dim);font-size:16px;margin:0 0 22px;max-width:62ch}
-  .meta{display:flex;flex-wrap:wrap;gap:8px 10px;margin:0;padding:0;list-style:none;font-size:13.5px}
+  .lede{color:var(--text-dim);font-size:16px;margin:0 0 18px;max-width:64ch}
+  .lede strong{color:var(--text)}
+  .meta{display:flex;flex-wrap:wrap;gap:8px 10px;margin:6px 0 0;padding:0;list-style:none;font-size:13.5px}
   .meta li{
     padding:6px 12px;border-radius:999px;
     background:var(--bg-card-2);border:1px solid var(--line);
@@ -110,27 +110,26 @@
   .meta li b{color:var(--text);font-weight:600}
 
   /* ---------- 通用块 ---------- */
-  section{margin-top:44px;scroll-margin-top:76px}
+  section{margin-top:46px;scroll-margin-top:76px}
   h2{
     font-size:22px;line-height:1.4;margin:0 0 14px;
     display:flex;align-items:baseline;gap:12px;
   }
   h2 .num{
-    font-variant-numeric:tabular-nums;
     font-size:13px;font-weight:700;
     color:var(--accent);
     background:rgba(255,209,102,.10);
     border:1px solid rgba(255,209,102,.28);
     border-radius:8px;
-    padding:2px 8px;
+    padding:2px 9px;
     flex:0 0 auto;
     transform:translateY(-2px);
   }
-  h3{font-size:17px;margin:26px 0 8px;color:var(--text)}
   p{margin:0 0 14px}
-  ul,ol{margin:0 0 14px;padding-left:1.35em}
-  li{margin:6px 0}
+  ul,ol{margin:0 0 14px;padding-left:1.4em}
+  li{margin:8px 0}
   li::marker{color:var(--text-dim)}
+  ol > li > ol{margin-top:8px}
   strong{color:#fff}
 
   .card{
@@ -141,31 +140,8 @@
     margin:0 0 16px;
   }
 
-  /* 三句话摘要 */
-  .tldr{
-    border-left:4px solid var(--accent);
-    background:linear-gradient(0deg,rgba(255,209,102,.05),rgba(255,209,102,.05)),var(--bg-card);
-  }
-  .tldr h2{margin-bottom:12px;font-size:19px}
-  .tldr ul{list-style:none;padding:0;margin:0}
-  .tldr li{
-    position:relative;padding-left:34px;margin:12px 0;color:var(--text);
-  }
-  .tldr li::before{
-    content:"✓";
-    position:absolute;left:0;top:2px;
-    width:22px;height:22px;border-radius:50%;
-    background:rgba(69,214,140,.14);
-    border:1px solid rgba(69,214,140,.35);
-    color:var(--green);
-    font-size:13px;font-weight:700;
-    display:flex;align-items:center;justify-content:center;
-    line-height:1;
-  }
-  .tldr li b{font-weight:700}
-
   /* 目录 */
-  nav.toc{margin-top:26px}
+  nav.toc{margin-top:30px}
   nav.toc h2{font-size:15px;letter-spacing:.16em;color:var(--text-dim);margin-bottom:12px}
   nav.toc .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
   nav.toc a{
@@ -179,25 +155,8 @@
   nav.toc a:hover{background:#242b3b;border-color:var(--line);text-decoration:none}
   nav.toc a::before{
     content:attr(data-n);
-    color:var(--accent);font-size:12px;font-weight:700;
-    font-variant-numeric:tabular-nums;
-  }
-
-  /* 表格 */
-  .table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;margin:0 0 16px}
-  table{border-collapse:collapse;width:100%;min-width:560px;font-size:14.5px}
-  th,td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:top}
-  th{background:#1a1f2b;color:var(--text-dim);font-weight:600;font-size:13.5px;white-space:nowrap}
-  tbody tr:last-child td{border-bottom:none}
-  td code,code{
-    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
-    font-size:.9em;
-    background:#12151d;
-    border:1px solid var(--line);
-    border-radius:6px;
-    padding:1px 6px;
-    color:#ffe3a1;
-    word-break:break-all;
+    color:var(--accent);font-size:13px;font-weight:700;
+    flex:0 0 auto;
   }
 
   /* 联系卡片 */
@@ -235,7 +194,7 @@
     body{background:#fff}
     .topbar,nav.toc,footer .spacer{display:none}
     .wrap{padding:0}
-    .card,.tldr{background:#fff;border:1px solid var(--line)}
+    .card{background:#fff;border:1px solid var(--line)}
     h1::after{background:#a87400}
     a{color:#111;text-decoration:underline}
   }
@@ -259,264 +218,253 @@
     <p class="eyebrow">Privacy Policy</p>
     <h1>隐私政策</h1>
     <p class="lede">
-      本政策说明《一步到位》（以下简称“本游戏”）如何处理与你有关的信息。
-      这是一款<strong>完全离线</strong>的推箱子解谜游戏：没有账号，没有联网，没有广告，
-      也没有第三方统计分析工具。你的游戏进度只保存在你自己的设备上。
+      杭州止也建筑设计科技有限公司（下文简称“止也”“本公司”“我们”）一向非常重视您的隐私，并会竭尽全力保护您的隐私。请您在使用我们的游戏服务前仔细阅读并确认您已经充分理解本政策所写明的内容，按照本隐私政策的指引做出您认为适当的选择。
+    </p>
+    <p class="lede">
+      您使用或在我们更新本隐私政策后（我们会及时提示您更新的情况）继续使用我们的服务，即意味着您同意本隐私政策（含更新版本）的全部内容。需要特别说明的是，本游戏为<strong>离线单机游戏</strong>，我们不收集您的个人信息。
     </p>
     <ul class="meta">
       <li><b>适用游戏</b> 一步到位（Android / Windows）</li>
       <li><b>版本</b> 1.5</li>
-      <li><b>生效日期</b> <time datetime="2026-12-04">2026 年 12 月 4 日</time></li>
-      <li><b>最近更新</b> <time datetime="2026-12-04">2026 年 12 月 4 日</time></li>
+      <li><b>生效日期</b> <time datetime="2026-12-05">2026 年 12 月 5 日</time></li>
+      <li><b>最近更新</b> <time datetime="2026-12-05">2026 年 12 月 5 日</time></li>
     </ul>
   </header>
-
-  <div class="card tldr" id="summary">
-    <h2 style="margin-top:0">三句话看懂</h2>
-    <ul>
-      <li><b>不收集个人信息。</b>不需要注册或登录，不采集姓名、手机号、位置、通讯录、设备标识符等任何个人数据。</li>
-      <li><b>不联网、无广告、无第三方 SDK。</b>所有关卡内置在安装包里，断网也能完整游玩；没有人看到你在玩什么。</li>
-      <li><b>只有本机存档。</b>关卡解锁进度与音量设置写在应用私有目录，卸载或清除数据即彻底删除，也从不上传到任何服务器。</li>
-    </ul>
-  </div>
 
   <nav class="toc" aria-label="目录">
     <h2>目录</h2>
     <div class="grid">
-      <a href="#s1" data-n="01">适用范围与开发发行方</a>
-      <a href="#s2" data-n="02">我们是否收集信息</a>
-      <a href="#s3" data-n="03">保存在你设备上的信息</a>
-      <a href="#s4" data-n="04">设备权限</a>
-      <a href="#s5" data-n="05">第三方服务与 SDK</a>
-      <a href="#s6" data-n="06">对外共享与披露</a>
-      <a href="#s7" data-n="07">存储地点与保存期限</a>
-      <a href="#s8" data-n="08">你的权利与数据删除</a>
-      <a href="#s9" data-n="09">未成年人保护</a>
-      <a href="#s10" data-n="10">数据安全</a>
-      <a href="#s11" data-n="11">本政策的更新</a>
-      <a href="#s12" data-n="12">如何联系我们</a>
+      <a href="#s1" data-n="一">我们如何收集和使用您的个人信息</a>
+      <a href="#s2" data-n="二">我们如何公开披露您的个人信息</a>
+      <a href="#s3" data-n="三">我们如何保护您的个人信息</a>
+      <a href="#s4" data-n="四">您的权利</a>
+      <a href="#s5" data-n="五">未成年人的个人信息保护</a>
+      <a href="#s6" data-n="六">本政策如何修订</a>
+      <a href="#s7" data-n="七">如何联系我们</a>
     </div>
   </nav>
 
-  <!-- 01 -->
+  <!-- 一 -->
   <section id="s1">
-    <h2><span class="num">01</span>适用范围与开发发行方</h2>
+    <h2><span class="num">一</span>我们如何收集和使用您的个人信息</h2>
     <p>
-      本政策适用于由<strong>杭州止也建筑设计科技有限公司</strong>（以下简称“我们”）开发并发布的手机游戏
-      《一步到位》，包括 Android 版（应用包名 <code>com.yibudaowei.pushbox</code>）与
-      Windows 桌面版。
+      在您使用本游戏服务的过程中，<strong>我们不会收集您的个人信息</strong>。本游戏为离线单机游戏，
+      无需注册、登录或实名认证，全部关卡与资源均打包在安装包内。具体说明如下：
     </p>
-    <p>
-      本游戏相关个人信息处理活动的处理者为杭州止也建筑设计科技有限公司，注册地址为
-      浙江省杭州市余杭区五常街道郭家兜路8号2幢7楼730室，联系方式见第 12 节。
-    </p>
-    <p>
-      本游戏是一款竖屏解谜游戏，内容为推箱子与整体滑动玩法的组合，全部关卡均为内置的离线内容。
-      凡通过官方渠道获取的版本，均适用本政策；若你从其他渠道获得修改版、破解版或二次打包版本，
-      其行为不受本政策约束，请谨慎安装。
-    </p>
+    <ol>
+      <li>
+        <strong>身份信息。</strong>我们不收集您的姓名、身份证号码、手机号码、电子邮箱、住址等身份信息，
+        也不需要您进行实名认证。
+      </li>
+      <li>
+        <strong>设备权限。</strong>本游戏不申请相机、麦克风、精确或粗略位置、通讯录、短信、通话记录、日历、
+        外部存储读写、电话状态等权限；当前版本（v1.5）的 Android 安装包中未声明联网（INTERNET）权限，
+        从系统层面不具备访问网络的能力。
+      </li>
+      <li>
+        <strong>本地存档。</strong>为便于您下次继续游玩，本游戏会在您的设备本地保存关卡解锁进度与音量设置
+        （Android 为应用私有目录，Windows 为 Godot 用户数据目录）。上述数据仅保存在您的设备上，
+        不会上传至我们的服务器，也不会与我们掌握的其他信息结合用于识别您的身份。
+      </li>
+      <li>
+        <strong>设备信息。</strong>我们不收集您的设备标识信息（包括 IMEI、Android ID、OAID、GAID、IDFA、
+        MAC 地址、ICCID、IMSI、序列号等），也不收集 IP 地址、应用安装列表、SIM 卡信息、设备型号等参数。
+      </li>
+      <li>
+        <strong>日志与行为数据。</strong>本游戏不含广告，未集成广告、统计分析、崩溃上报、推送、社交登录与分享、
+        支付等任何第三方 SDK，因此不会收集您的登录日志、对局信息、崩溃记录等用于运营分析、广告投放或反作弊。
+      </li>
+      <li>
+        <strong>支付信息。</strong>本游戏无充值、内购或订阅功能，不收集充值记录、消费记录等支付信息。
+      </li>
+      <li>
+        <strong>社交与内容。</strong>本游戏不含社交、语音、视频或玩家互动功能，不访问麦克风、摄像头，
+        不收集您发送的文字、图片、语音、视频等内容。
+      </li>
+      <li>
+        <strong>传感器。</strong>本游戏为 2D 解谜游戏，不调用陀螺仪、加速度、重力、磁场等传感器，
+        也不收集传感器信息。
+      </li>
+      <li>
+        <strong>法律法规例外。</strong>根据相关法律法规及国家标准，以下情形中处理您的个人信息无需征求您的授权同意
+        （本游戏不收集个人信息，下列情形仅作合规说明）：
+        <ol>
+          <li>与国家安全、国防安全等国家利益直接相关；</li>
+          <li>与公共安全、公共卫生、公共知情等重大公共利益直接相关；</li>
+          <li>与犯罪侦查、起诉、审判和判决执行等直接相关；</li>
+          <li>出于维护您或其他个人的生命、财产、声誉等重大合法权益但又很难得到本人同意；</li>
+          <li>所收集的个人信息是您自行向社会公众公开；</li>
+          <li>从合法公开披露的信息中收集个人信息的，如合法的新闻报道、政府信息公开等渠道；</li>
+          <li>根据您要求签订和履行合同所必需；</li>
+          <li>用于维护所提供的产品或服务的安全稳定运行所必需，例如发现、处置产品或服务的故障；</li>
+          <li>为开展合法的新闻报道所必需；</li>
+          <li>出于公共利益开展统计或学术研究所必要，且其对外提供学术研究或描述的结果时，对结果中所包含的个人信息进行去标识化处理；</li>
+          <li>法律法规规定的其他情形。</li>
+        </ol>
+      </li>
+      <li>
+        <strong>功能更新。</strong>请您理解，我们向您提供的功能和服务可能是不断更新和发展的。
+        如果未来某一功能或服务涉及收集您的信息，我们会通过游戏内弹窗提示、网站公告等方式另行向您说明
+        信息收集的内容、范围和目的，以征得您的同意。
+      </li>
+      <li>
+        <strong>从第三方获取您个人信息的情形。</strong>目前，我们不会主动从任何第三方获取您的个人信息。
+        如未来为业务发展需要从第三方间接获取您的个人信息，我们会在获取前向您明示信息来源、类型及使用范围；
+        如相关处理活动超出您原本授权同意的范围，我们会在处理前征得您的明示同意，
+        并要求该第三方保证其提供信息的合法性。
+      </li>
+      <li>
+        <strong>您个人信息使用的规则。</strong>（1）我们仅在本政策约定范围内使用信息；（2）如超出收集时所声称的目的
+        及具有直接或合理关联的范围，我们会在使用前再次告知并征得您的明示同意。由于本游戏不收集个人信息，
+        上述规则在本游戏中不发生；未来如涉及，我们将严格遵守。
+      </li>
+      <li>
+        <strong>您个人信息的对外提供。</strong>我们不会向广告商、数据分析公司等合作伙伴共享您的设备信息或
+        游戏内行为数据；除本政策规定的情形外，我们不会主动共享、提供或转让您的个人信息至第三方。
+        如存在其他共享、转让或公开披露的情形，我们会确认该第三方已征得您的明示同意。
+      </li>
+      <li>
+        <strong>信息分享征得同意的例外。</strong>根据相关法律法规及国家标准，以下情形中，
+        我们可能会共享、转让、公开披露个人信息而无需事先征得您的授权同意：
+        <ol>
+          <li>经您本人（或您的监护人）书面授权或应用户本人（或其监护人）的书面要求而授权披露；</li>
+          <li>有关法律要求本公司披露；</li>
+          <li>司法机关或行政机关基于法定程序要求本公司提供；</li>
+          <li>出于维护个人信息主体或其他个人的生命、财产等重大合法权益但又很难得到本人同意；</li>
+          <li>个人信息主体自行向社会公众公开个人信息；</li>
+          <li>从合法公开披露的信息中收集个人信息的，如合法的新闻报道、政府信息公开等渠道。</li>
+        </ol>
+      </li>
+    </ol>
   </section>
 
-  <!-- 02 -->
+  <!-- 二 -->
   <section id="s2">
-    <h2><span class="num">02</span>我们是否收集信息</h2>
-    <p>
-      <strong>不收集。</strong>本游戏没有服务器，也没有任何收集、上传或回传数据的功能。
-      具体而言，我们<strong>不会</strong>收集或请求以下任何一类信息：
-    </p>
-    <ul>
-      <li>身份信息：姓名、手机号码、电子邮箱、身份证件、住址等；</li>
-      <li>账号信息：本游戏没有注册、登录、第三方账号授权或云端存档；</li>
-      <li>位置信息：不请求定位权限，也不通过其他方式推断你的位置；</li>
-      <li>设备信息：不采集 IMEI、MAC 地址、Android ID、广告标识符（OAID / IDFA）、序列号等设备标识；</li>
-      <li>通讯与内容：不读取通讯录、短信、通话记录、相册、剪贴板或输入内容；</li>
-      <li>使用行为：不含埋点、统计分析、崩溃上报或个性化推荐功能，我们不知道你玩到第几关、玩了多久；</li>
-      <li>支付信息：本游戏无充值、无内购、无订阅，不涉及任何支付信息。</li>
-    </ul>
-    <p>
-      因此，我们既没有能力、也没有途径识别出具体是哪位玩家在使用本游戏。
-    </p>
+    <h2><span class="num">二</span>我们如何公开披露您的个人信息</h2>
+    <p>我们仅会在以下情况下，公开披露您的个人信息：</p>
+    <ol>
+      <li>获得您明确同意后。</li>
+      <li>
+        基于法律的披露：在法律、法律程序、诉讼或政府主管部门强制性要求的情况下，
+        我们可能会公开披露您的个人信息。
+      </li>
+      <li>
+        特别说明：由于本游戏不收集个人信息，我们实际上不存在可供公开披露的个人信息。
+      </li>
+    </ol>
   </section>
 
-  <!-- 03 -->
+  <!-- 三 -->
   <section id="s3">
-    <h2><span class="num">03</span>保存在你设备上的信息</h2>
-    <p>
-      为了让你下次打开游戏时能接着玩，本游戏会在<strong>你自己的设备</strong>上写入少量本地存档。
-      这些文件位于应用私有目录，不会离开你的设备，也不会同步到云端：
-    </p>
-    <div class="table-wrap">
-      <table>
-        <thead>
-          <tr><th>文件</th><th>保存的内容</th><th>用途</th></tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><code>progress.cfg</code></td>
-            <td>标准 / 挑战 / 试炼三种模式各自解锁到第几关、是否已通关</td>
-            <td>记录进度，下次启动时继续</td>
-          </tr>
-          <tr>
-            <td><code>settings.cfg</code></td>
-            <td>背景音乐与音效的音量数值</td>
-            <td>记住你的音量偏好</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-    <p>这些文件的存放位置：</p>
-    <ul>
-      <li><strong>Android：</strong>应用私有目录（<code>/data/data/com.yibudaowei.pushbox/</code> 下），普通应用与其他应用均无法读取；</li>
-      <li><strong>Windows：</strong>Godot 用户数据目录，通常为 <code>%APPDATA%\Godot\app_userdata\一步到位</code>。</li>
-    </ul>
-    <p>
-      存档内容只有关卡进度和音量数值，<strong>不包含</strong>任何可识别个人身份的信息，也不包含你的操作记录。
-      我们不参与 Android 的系统云备份，存档不会被自动上传到任何云服务。
-      这些数据仅用于实现游戏本身的功能，属于“实现产品基本功能所必需”，不用于任何其他目的。
-    </p>
+    <h2><span class="num">三</span>我们如何保护您的个人信息</h2>
+    <ol>
+      <li>
+        我们重视并保护您的信息安全，已使用符合业界标准的安全防护措施，
+        防止数据遭到未经授权访问、公开披露、使用、修改、损坏或丢失。
+        同时，我们建议您在使用产品和服务时充分注意对个人信息的保护。
+      </li>
+      <li>
+        我们会采取一切合理可行的措施，确保不收集与游戏功能无关的个人信息。本地存档仅保存在您的设备上，
+        并保留至您主动清除应用数据或卸载游戏，除非需要延长保留期或受到法律的允许。
+      </li>
+      <li>
+        互联网并非绝对安全的环境。本游戏不发起网络请求、不上传任何数据，
+        因此不存在传输环节被窃听或云端数据库被泄露的风险。但仍建议您妥善保管自己的设备，
+        避免本地存档被他人查看或清除。
+      </li>
+      <li>
+        在不幸发生个人信息安全事件后，我们将按照法律法规的要求及时向您告知：安全事件的基本情况和可能的影响、
+        我们已采取或将要采取的处置措施、您可自主防范和降低风险的建议、对您的补救措施等。
+        我们将及时以邮件、信函、电话、推送通知等方式告知；难以逐一告知个人信息主体时，
+        我们会采取合理、有效的方式发布公告。同时，我们还将按照监管部门要求，
+        主动上报个人信息安全事件的处置情况。
+      </li>
+    </ol>
   </section>
 
-  <!-- 04 -->
+  <!-- 四 -->
   <section id="s4">
-    <h2><span class="num">04</span>设备权限</h2>
+    <h2><span class="num">四</span>您的权利</h2>
     <p>
-      本游戏的全部关卡、音乐与美术资源都打包在安装包内，<strong>无需联网即可完整游玩</strong>。
-      当前版本（v1.5）的 Android 安装包中甚至没有声明联网（INTERNET）权限，
-      从系统层面就不具备访问网络的能力。游戏也不会在运行时向你弹出任何权限授权请求。
-      具体来说，本游戏不声明、也不使用以下敏感权限：
+      在您使用本游戏服务期间，您有权查询、更正、删除您的个人信息，撤回您的授权同意，注销账号以及投诉举报。
     </p>
-    <ul>
-      <li>相机、麦克风、录音；</li>
-      <li>精确或粗略位置；</li>
-      <li>通讯录、短信、通话记录、日历；</li>
-      <li>外部存储的读取与写入（你的存档写在应用私有目录内，无需存储权限）；</li>
-      <li>电话状态、设备标识、后台自启动、悬浮窗。</li>
-    </ul>
-    <p>
-      在 Windows 上，本游戏为单文件程序，不写入注册表、不修改系统设置、不安装后台服务，
-      只在你主动运行时占用前台窗口。
-    </p>
-    <p>
-      需要说明的是：如果你通过应用商店下载或更新游戏，商店客户端可能会依据其自身的隐私政策收集
-      账号、下载与设备信息。这属于应用分发平台的行为，不在本游戏的控制范围内，请查阅你所使用商店的隐私政策。
-    </p>
+    <ol>
+      <li>
+        <strong>查询、更正与删除。</strong>由于本游戏不收集个人信息、不设账号体系，上述权利主要通过管理本机存档实现：
+        您可以在系统设置中清除本应用的数据，或直接卸载游戏，从而删除全部本地存档。
+        删除后再次打开游戏，将从第 1 关重新开始。
+      </li>
+      <li>
+        <strong>撤回同意。</strong>本游戏无需注册、登录即可游玩，不依赖您的授权同意；
+        如未来涉及需要同意的功能，您可以随时撤回。
+      </li>
+      <li>
+        <strong>投诉举报。</strong>您可以通过第七条公布的方式与我们联系，我们将在 15 日内处理，
+        您的意见将会得到及时的处理。
+      </li>
+      <li>
+        <strong>无法响应的情形。</strong>在以下情形中，按照法律法规要求，我们将无法响应您的请求：
+        <ol>
+          <li>与国家安全、国防安全有关；</li>
+          <li>与公共安全、公共卫生、重大公共利益有关；</li>
+          <li>与犯罪侦查、起诉和审判等有关；</li>
+          <li>有充分证据表明您存在主观恶意或滥用权利；</li>
+          <li>响应您的请求将导致您或其他个人、组织的合法权益受到严重损害的。</li>
+        </ol>
+      </li>
+    </ol>
   </section>
 
-  <!-- 05 -->
+  <!-- 五 -->
   <section id="s5">
-    <h2><span class="num">05</span>第三方服务与 SDK</h2>
-    <p>
-      本游戏<strong>未集成</strong>任何第三方 SDK，包括但不限于广告平台（如穿山甲、优量汇、AdMob）、
-      统计分析工具、崩溃收集、推送服务、社交登录与分享、支付或内购组件。因此不存在第三方通过本游戏
-      收集你信息的情形。
-    </p>
-    <p>游戏中仅涉及以下两类第三方内容，它们都不会联网、也不会收集信息：</p>
-    <ul>
-      <li><strong>游戏引擎：</strong>Godot Engine（MIT 许可证），作为运行框架随游戏一起分发，本身不含数据收集功能；</li>
-      <li><strong>内嵌字体：</strong>Noto Sans SC（SIL Open Font License 1.1），仅作为静态字体文件打包在安装包内，用于界面显示。</li>
-    </ul>
-    <p>
-      游戏内不包含任何网页视图（WebView）、外链跳转或内嵌网页，也不使用 Cookie、像素标签、
-      本地存储追踪等任何类似技术。
-    </p>
+    <h2><span class="num">五</span>未成年人的个人信息保护</h2>
+    <ol>
+      <li>
+        本游戏的适龄提示为 <strong>8 周岁及以上</strong>。若您是未成年人，请在法定监护人的陪同下阅读本政策，
+        并在取得监护人同意后使用本游戏服务。
+      </li>
+      <li>
+        若您是未成年人的法定监护人，请您关注您所监护的未成年人是否是在取得您的授权同意之后使用本游戏服务
+        或提供其个人信息。我们将根据国家相关法律法规的规定保护未成年人的个人信息。
+      </li>
+      <li>
+        本游戏不收集任何个人信息，也不会主动收集未成年人（尤其是 14 周岁以下儿童）的个人信息。
+        监护人如果希望清除未成年人的游戏进度，可以按第四条说明清除应用数据或卸载游戏。
+      </li>
+      <li>
+        如果我们发现自己在未事先获得可证实的父母或监护人同意的情况下收集了未成年人的个人信息，
+        则会设法尽快删除相关数据。
+      </li>
+    </ol>
   </section>
 
-  <!-- 06 -->
+  <!-- 六 -->
   <section id="s6">
-    <h2><span class="num">06</span>对外共享与披露</h2>
-    <p>
-      由于本游戏不收集任何信息，我们<strong>没有</strong>可出售、共享、转让或公开披露的个人数据。
-      我们不会：
-    </p>
-    <ul>
-      <li>向广告商、数据分析公司或任何第三方出售、出租你的信息；</li>
-      <li>将你的游戏进度或设备信息上传至我们的服务器（我们并没有这样的服务器）；</li>
-      <li>因商业合作、并购或重组而转移你的信息。</li>
-    </ul>
-    <p>
-      若未来因法律法规要求或司法、行政机关依法定程序提出要求，我们依法配合；
-      但由于本游戏不持有任何个人信息，实际上不存在可提供的数据。
-    </p>
+    <h2><span class="num">六</span>本政策如何修订</h2>
+    <ol>
+      <li>
+        我们的隐私政策可能变更。未经您明确同意，我们不会削减您按照本隐私政策所应享有的权利。
+        我们会在本页面、公司网站或游戏内弹窗发布对本政策所做的任何变更，并更新页面顶部的「最近更新」日期。
+      </li>
+      <li>
+        对于重大变更，我们还会以合适的方式提供更为显著的通知。本政策所指的重大变更包括但不限于：
+        <ol>
+          <li>我们的服务模式发生重大变化，如处理个人信息的目的、处理的个人信息类型、个人信息的使用方式等；</li>
+          <li>我们在所有权结构、组织架构等方面发生重大变化，如业务调整、破产并购等引起的所有者变更等；</li>
+          <li>个人信息共享、转让或公开披露的主要对象发生变化；</li>
+          <li>您参与个人信息处理方面的权利及其行使方式发生重大变化；</li>
+          <li>我们负责处理个人信息安全的责任部门、联络方式及投诉渠道发生变化时；</li>
+          <li>个人信息安全影响评估报告表明存在高风险时。</li>
+        </ol>
+      </li>
+    </ol>
   </section>
 
-  <!-- 07 -->
+  <!-- 七 -->
   <section id="s7">
-    <h2><span class="num">07</span>存储地点与保存期限</h2>
-    <ul>
-      <li><strong>存储地点：</strong>仅存储在你本人的设备上，不跨境传输，不存在境外服务器；</li>
-      <li><strong>保存期限：</strong>存档会一直保留在你设备上，直到你主动清除应用数据或卸载游戏；</li>
-      <li><strong>我们持有的数据：</strong>无。我们没有数据库、没有账号系统，也没有任何数据副本。</li>
-    </ul>
-  </section>
-
-  <!-- 08 -->
-  <section id="s8">
-    <h2><span class="num">08</span>你的权利与数据删除</h2>
+    <h2><span class="num">七</span>如何联系我们</h2>
     <p>
-      由于本游戏不收集个人信息，不存在需要向我们查询、更正、导出或注销的账户数据。
-      对于设备上的本地存档，你可以随时自行完全删除：
-    </p>
-    <ul>
-      <li><strong>Android：</strong>进入系统「设置 → 应用 → 一步到位 → 存储」，选择「清除数据」；
-        或直接卸载游戏。两种方式都会立即删除全部存档；</li>
-      <li><strong>Windows：</strong>删除 <code>%APPDATA%\Godot\app_userdata\一步到位</code> 文件夹，
-        或直接删除游戏程序本身。</li>
-    </ul>
-    <p>
-      删除存档只影响本机的关卡解锁进度与音量设置，不会影响你的设备或其他应用。
-      清除后再次打开游戏，将从第 1 关重新开始。
-    </p>
-  </section>
-
-  <!-- 09 -->
-  <section id="s9">
-    <h2><span class="num">09</span>未成年人保护</h2>
-    <p>
-      本游戏面向 <strong>8 周岁及以上</strong>用户，游戏内不包含社交、聊天、好友、排行榜、
-      用户生成内容、广告与任何形式的付费项目，也不包含可能诱导消费的设计。
-    </p>
-    <p>
-      我们不会主动收集未成年人（尤其是 14 周岁以下儿童）的个人信息。由于本游戏整体不收集任何个人信息，
-      未成年人可以放心游玩。家长或监护人如果希望清除孩子的游戏进度，可按第 8 节说明清除应用数据或卸载游戏。
-    </p>
-    <p>
-      如你认为我们在你不知情的情况下处理了未成年人的个人信息，请通过第 12 节的方式联系我们，
-      我们会在核实后尽快处理。
-    </p>
-  </section>
-
-  <!-- 10 -->
-  <section id="s10">
-    <h2><span class="num">10</span>数据安全</h2>
-    <p>
-      本游戏的设计原则是“不产生需要保护的数据”：没有网络请求，没有账号，没有服务器，
-      也没有第三方 SDK，因此不存在传输环节被窃听、云端数据库被泄露或第三方滥用信息的风险。
-    </p>
-    <p>
-      本地存档受操作系统沙盒机制保护，其他普通应用无法读取。
-      但仍建议你妥善保管自己的设备：设备丢失或被他人使用时，存档（例如你已通关的进度）可能被看到或被清除。
-    </p>
-  </section>
-
-  <!-- 11 -->
-  <section id="s11">
-    <h2><span class="num">11</span>本政策的更新</h2>
-    <p>
-      如果游戏未来新增联网、云存档、广告或统计分析等功能，我们会相应更新本政策，并在更新后修改页面顶部的
-      「最近更新」日期。涉及处理范围发生实质变化的，我们会通过版本更新说明、游戏内提示或本页面显著位置
-      提前告知；在法律要求的情况下，还会重新征得你的同意。
-    </p>
-    <p>
-      建议你在安装新版本后留意本页面。若你在政策更新后继续使用本游戏，即表示你接受更新后的政策。
-    </p>
-  </section>
-
-  <!-- 12 -->
-  <section id="s12">
-    <h2><span class="num">12</span>如何联系我们</h2>
-    <p>
-      如果你对本政策有任何疑问、意见或投诉，或者希望了解与你有关的数据处理情况，欢迎联系我们。
-      我们会在收到请求后 <strong>15 个工作日</strong>内答复。
+      如您对本隐私政策或您个人信息的相关事宜有任何问题、意见或建议，请通过以下方式与我们联系：
     </p>
     <div class="card contact">
       <dl>
@@ -526,17 +474,19 @@
         <dd>浙江省杭州市余杭区五常街道郭家兜路8号2幢7楼730室</dd>
         <dt>联系电话</dt>
         <dd><a href="tel:+8613571984713">13571984713</a></dd>
-        <dt>适用游戏</dt>
-        <dd>一步到位（<code>com.yibudaowei.pushbox</code>）v1.5</dd>
         <dt>回复时限</dt>
-        <dd>15 个工作日内</dd>
+        <dd>15 日内</dd>
       </dl>
     </div>
+    <p>
+      一般情况下，我们将在 15 日内回复。如果您对我们的回复不满意，特别是我们的个人信息处理行为
+      严重损害了您的合法权益，您还可以向网信、电信、公安及市场监督管理等监管部门进行投诉或举报。
+    </p>
   </section>
 
   <footer>
-    <span>© 2026 杭州止也建筑设计科技有限公司</span>
-    <span>《一步到位》隐私政策 · v1.5 · 更新于 <time datetime="2026-12-04">2026-12-04</time></span>
+    <span>杭州止也建筑设计科技有限公司</span>
+    <span>《一步到位》隐私政策 · v1.5 · 更新于 <time datetime="2026-12-05">2026-12-05</time></span>
     <span class="spacer"></span>
     <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">回到顶部 ↑</a>
   </footer>
